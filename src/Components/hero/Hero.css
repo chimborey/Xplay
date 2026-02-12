@@ -1,0 +1,273 @@
+.herosection {
+      padding-top: 120px;
+      height: 650px;
+      background-color: rgb(199, 198, 198);
+      width: 100%;
+}
+
+.hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 42px;
+      margin-top: 50px;
+}
+
+.heroleft {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      margin: 5px 5px;
+      /* background-color: blueviolet; */
+      width: 760px;
+}
+
+
+.left_01 {
+      display: flex;
+      flex-direction: column;
+      justify-content: left;
+      align-items: start;
+      margin-right: auto;
+}
+
+.left_01 .h1 {
+      font-size: 35px;
+      color: black;
+      text-transform: capitalize;
+      margin-bottom: 20px;
+}
+
+.left_01 .p {
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-align: justify;
+      text-indent: 10px;
+      margin-bottom: 20px;
+      color: gray;
+}
+
+.left_01 .max_01 {
+      display: flex;
+      position: relative;
+      align-items: center;
+      margin-bottom: 20px;
+}
+
+.left_01 .max_01 .email {
+      border: none;
+      outline: none;
+      width: 370px;
+      padding: 10px 15px;
+      background-color: white;
+      border-radius: 7px;
+}
+
+.left_01 .max_01 .email::placeholder {
+      text-transform: capitalize;
+      color: gray;
+}
+
+.left_01 .button {
+      position: absolute;
+      right: -4px;
+      width: 150px;
+      background-color: oklch(47.241% 0.17653 259.732);;
+      border: none;
+      outline: none;
+      padding: 10px 0px;
+      border-radius: 7px;
+}
+
+.left_01 .button .button01 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: capitalize;
+      color: oklch(98.4% 0.019 200.873);
+      
+}
+
+.left_01 .button .button01 .button01_01 {
+      margin-right: 10px;
+      
+}
+
+.left_02 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      /* gap: 34px; */
+      width: 370px;
+      margin-right: auto;
+}
+
+.left_02 h5 {
+      font-size: 18px;
+      color: oklch(38.6% 0.063 188.416);
+      text-transform: capitalize;
+}
+
+
+
+
+.heroright {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+}
+
+.right_01 {
+      overflow: hidden;
+      border: none;
+      background-color: aliceblue;
+      border-radius: 7px;
+      margin-bottom: 20px;
+}
+
+.heroright .right_01 {
+      display: flex;
+      justify-content: left;
+      align-items: center;
+      flex-direction: column;
+      width: 570px;
+      /* background-color: aqua; */
+      transform: translateX(-20%);
+}
+
+.logo_p {
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-align: justify;
+      text-indent: 10px;
+      color: gray;
+      align-items: center;
+      justify-content: center;
+      display: flex;
+}
+
+.pay {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 465px;
+      border: 1px solid gray;
+      border-radius: 7px;
+      margin-top: 20px;
+}
+
+.pay_p_00 {
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-align: justify;
+      text-indent: 10px;
+      color: rgb(99, 90, 90);
+      margin-right: auto;
+      transform: translateX(20px);
+      margin-top: 17px;
+}
+
+.pay_p_01 {
+      font-size: 23px;
+      color: black;
+      margin-right: auto;
+      transform: translateX(20px);
+}
+
+.pay_p_02 {
+      font-size: 8px;
+      margin-right: auto;
+      color: rgb(99, 90, 90);
+      transform: translateX(20px);
+      margin-bottom: 20px;
+}
+
+.cart {
+      display: flex;
+      margin-top: 20px;
+      position: relative;
+      align-content: center;
+      justify-content: center;
+}
+
+.cart #cart {
+      width: 465px;
+      /* background-color: red; */
+      border: 1px solid rgb(213, 213, 213);
+      outline: none;
+      padding: 10px 5px;
+      border-radius: 7px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      font-size: 18px;
+      text-transform: capitalize;
+}
+
+#cart::placeholder {
+      text-transform: capitalize;
+      color: gray;
+}
+
+.bank {
+      margin-top: 20px;
+      width: 465px;
+      /* background-color: red; */
+      border: 1px solid rgb(213, 213, 213);
+      outline: none;
+      padding: 10px 5px;
+      border-radius: 7px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      font-size: 18px;
+      text-transform: capitalize;
+}
+.pay00 {
+      margin-top: 20px;
+      width: 465px;
+      background-color: oklch(43.2% 0.095 166.913);
+      border: 1px solid rgb(213, 213, 213);
+      outline: none;
+      padding: 10px 5px;
+      border-radius: 7px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      font-size: 18px;
+      text-transform: capitalize;
+      color: aliceblue;
+      margin-bottom: 20px;
+      align-content: center;
+      justify-content: center;
+      display: flex;
+}
+.right_02{
+      position: absolute;
+      width: 230px;
+      background-color: oklch(60% 0.118 184.704);
+      right: -10px;
+      height: 300px;
+      top: -60px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 7px;
+}
+.creditcart{
+      display: flex;
+      flex-direction: column;
+      margin-left: 20px;
+      text-transform: capitalize;
+      position: relative;
+}
+.creditcart h4{
+      font-size: 18px;
+      color: white;
+      margin-top: 20px;
+}
+.creditcart p{
+      font-size: 18px;
+      color: white;
+}

@@ -1,0 +1,49 @@
+.AboutSection {
+      overflow: hidden;
+      width: 100%;
+}
+.p{
+      color: rgb(193, 190, 190);
+      font-size: 15px;
+      margin-top: 20px;
+}
+.experience{
+      display: flex;
+      justify-content: space-between;
+      align-content: center;
+      color: rgb(23, 25, 25);
+      margin-top: 20px;
+}
+.experience h1{
+      font-size: 24px;
+      text-transform: capitalize;
+}
+.experience p{
+      font-size: 15px;
+      color: rgb(188, 186, 186);
+      text-indent: 25px;
+      text-align: justify;
+}
+.icon{
+      margin-top: 40px;
+      display: grid;
+      gap: 35px;
+      grid-template-columns: repeat(3,1fr);
+}
+.icon1{
+      display: flex;
+      flex-direction: column;
+      border: none;
+}
+.icon1 h3{
+      margin-top: 5px;
+      font-size: 20px;
+      color: rgb(15, 15, 16);
+      text-transform: capitalize;
+}
+.icon1 p{
+      font-size: 15px;
+      color: rgb(183, 176, 176);
+      margin-top: 5px;
+      margin-bottom: 60px;
+}

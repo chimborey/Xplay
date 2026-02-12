@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* font-title */
+.font-title{
+      font-family: "Oswald", sans-serif;
+}
+/* font-desc */
+.font-desc{
+      font-family: "Momo Signature", cursive;
+}
+/* font-text */
+.font-text{
+      font-family: "Edu SA Hand", cursive;
+}

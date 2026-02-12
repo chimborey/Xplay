@@ -1,0 +1,98 @@
+.header{
+      width: 100%;
+      background-color: oklch(97% 0 0);
+      position: fixed;
+      box-shadow: 3px 3px 3px oklch(55.2% 0.016 285.938);
+      border-bottom: 1px solid oklch(55.2% 0.016 285.938);
+}
+.navbar{
+      margin: auto;
+      color: blue;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 60px;
+}
+.logo{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+}
+.logo .h3{
+      color: oklch(70.4% 0.14 182.503);
+      text-transform: capitalize;
+      font-size: 24px;
+      letter-spacing: 3px;
+}
+.logo .h3 span{
+      color: oklch(54.6% 0.245 262.881);
+}
+.ImgLogo{
+      width:57px;
+      height: 57px;
+      border-radius: 50%;
+      padding-top: 5px;
+      padding-bottom: 5px;
+}
+.menu{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 75px;
+      text-transform: capitalize;
+}
+.menu .Navlink{
+      text-transform: capitalize;
+      color: oklch(14.1% 0.005 285.823);
+      transition: all 0.4s linear;
+      font-size: 22px;
+}
+.Navlink:hover{
+      color: oklch(70.214% 0.13862 56.537);
+      transform: scale(1.2);
+      transition-duration: 0.4s;
+}
+.SignInButton {
+      width: 130px;
+      padding: 5px 25px;
+      border: 1px solid oklch(14.1% 0.005 285.823);
+      border-radius: 10px;
+      background-color: oklch(51.4% 0.222 16.935);
+      text-transform: capitalize;
+      font-size: 20px;
+      transition: all 0.3s linear;
+      color: aliceblue;
+}
+.SignInButton:hover{
+      transition-duration: 0.3s;
+      transform: rotate(5deg);
+}
+.btns{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+}
+.btn{
+      font-size: 30px;
+}
+.menus{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 75px;
+      text-transform: capitalize;
+}
+.menu .Navlinks{
+      text-transform: capitalize;
+      color: oklch(14.1% 0.005 285.823);
+      transition: all 0.4s linear;
+      font-size: 22px;
+}
+.Navlinks:hover{
+      color: oklch(70.214% 0.13862 56.537);
+      transform: scale(1.2);
+      transition-duration: 0.4s;
+}

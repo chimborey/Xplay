@@ -1,0 +1,124 @@
+.help {
+      overflow: hidden;
+      /* background-color: oklch(62.822% 0.12007 271.693); */
+      width: 100%;
+}
+
+.helphero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-direction: column;
+}
+
+.helphero h6 {
+      font-size: 12px;
+      color: oklch(34.308% 0.17475 265.353);
+      margin-right: auto;
+      margin: auto;
+      margin-top: 20px;
+      text-transform: capitalize;
+}
+
+.helphero h3 {
+      font-size: 32px;
+
+}
+
+.helphero h2 {
+      font-size: 34px;
+}
+
+.helphero p {
+      font-size: 12px;
+      color: oklch(58.768% 0.00281 166.325);
+      margin-top: 3px;
+}
+
+.group {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 20px;
+      gap: 70px;
+      text-align: center;
+}
+
+.div29 h4 {
+      font-size: 28px;
+}
+
+.div29 p {
+      font-size: 12px;
+      color: oklch(43.7% 0.078 188.216);
+}
+
+.group01 {
+      margin-top: 40px;
+      color: oklch(43.7% 0.078 188.216);
+}
+
+.plus {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 50px;
+      margin-top: 20px;
+      margin-bottom: 40px;
+}
+
+.plus1 {
+      width: 730px;
+      height: 220px;
+      background-color: oklch(55.232% 0.0484 260.34);
+      margin-right: auto;
+      position: relative;
+      border: none;
+      border-radius: 7px;
+}
+
+.plus1 p {
+      font-size: 34px;
+      color: oklch(19.352% 0.00316 197.282);
+      padding: 0px 50px;
+      text-transform: capitalize;
+      
+}
+.plus1_01{
+      position: absolute;
+      bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 50px;
+}
+.plus1_01 h3{
+      font-size: 18px;
+}
+.plus2 {
+      width: 730px;
+      height:220px;
+      background-color: oklch(43.733% 0.10446 154.979);
+      margin-right: auto;
+      position: relative;
+      border: none;
+      border-radius: 7px;
+}
+.plus2 p {
+      font-size: 34px;
+      color: oklch(19.352% 0.00316 197.282);
+      padding: 0px 50px;
+      text-transform: capitalize;
+      margin-right: auto;
+      
+}
+.plus1_02{
+      position: absolute;
+      bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 50px;
+}
+.plus1_02 h3{
+      font-size: 18px;
+}

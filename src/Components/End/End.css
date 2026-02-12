@@ -1,0 +1,59 @@
+.endsection {
+      overflow: hidden;
+      /* background-color: oklch(62.822% 0.12007 271.693); */
+      width: 100%;
+}
+.end{
+      background-color: oklch(12.9% 0.042 264.695);
+      overflow:hidden;
+      border-radius: 7px;
+      margin-bottom: 40px;
+}
+.divdvi{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+}
+.read h4{
+      font-size: 23px;
+      color: aliceblue;
+}
+.read .lorem{
+      font-size: 12px;
+      color: aliceblue;
+      margin-top: 3px;
+}
+.submit{
+      display: flex;
+      align-items: center;
+      justify-content:center;
+      gap: 10px;
+      width: 60%;
+      /* background-color: rebeccapurple; */
+}
+.submit .sub{
+      width: 170px;
+      padding: 8px 20px;
+      text-transform: capitalize;
+      border: 1px solid oklch(60% 0.118 184.704);
+      outline: none;
+      border-radius: 7px;
+      background-color: oklch(60% 0.118 184.704);
+      color: aliceblue;
+}
+.start{
+      display: flex;
+      align-items: center;
+      /* gap: 20px; */
+      position: relative;
+}
+.start .str{
+      width: 170px;
+      padding: 8px 20px;
+      text-transform: capitalize;
+      border: 1px solid oklch(97.267% 0.00181 249.229);
+      outline: none;
+      border-radius: 7px;
+      color: aliceblue;
+}
